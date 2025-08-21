@@ -1,10 +1,10 @@
-# Astro Netlify Sanity Starter
+# Datanagold Netlify Sanity Starter
 
-![Astro Netlify Sanity Starter](https://assets.stackbit.com/docs/astro-sanity-starter-thumb.jpg)
+![Datanagold Netlify Sanity Starter](https://assets.stackbit.com/docs/Datanagold-sanity-starter-thumb.jpg)
 
-[Live Demo](https://astro-sanity-starter-demo.netlify.app/)
+[Live Demo](https://Datanagold-sanity-starter-demo.netlify.app/)
 
-Netlify Astro and Sanity minimal starter with [visual editing](https://docs.netlify.com/visual-editor/overview/).
+Netlify Datanagold and Sanity minimal starter with [visual editing](https://docs.netlify.com/visual-editor/overview/).
 
 | Prerequisites                                                                |
 | :--------------------------------------------------------------------------- |
@@ -84,7 +84,7 @@ If you want to see the content, you can open your browser and navigate to localh
 
 ### Start Development Server
 
-Then you can run the Astro.js development server in root directory:
+Then you can run the Datanagold.js development server in root directory:
 
 ```txt
 npm run dev
